@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<title>beast_store</title>
+<style>
+  :root{
+    --neon:#00ffe1;
+    --bg:#070b10;
+    --card:#0e1622;
+  }
+  *{box-sizing:border-box;font-family:Segoe UI,Arial}
+  body{
+    margin:0;min-height:100vh;
+    background:radial-gradient(1200px 600px at top,var(--bg),#000);
+    color:#fff;display:flex;align-items:center;justify-content:center;
+  }
+  .panel{
+    width:360px;border-radius:18px;
+    background:linear-gradient(180deg,#0b1320,var(--card));
+    box-shadow:0 0 40px #00ffe122, inset 0 0 20px #00ffe10f;
+    padding:18px;
+  }
+  .title{
+    display:flex;align-items:center;justify-content:space-between;
+    margin-bottom:12px;
+  }
+  .title h1{
+    font-size:18px;letter-spacing:2px;margin:0;
+    color:var(--neon);text-shadow:0 0 10px #00ffe155;
+  }
+  .chip{
+    padding:6px 10px;border-radius:999px;
+    background:#00ffe120;color:var(--neon);font-size:11px;
+  }
+  .grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:12px;
+  }
+  .card{
+    background:#0a1220;border-radius:14px;padding:12px;
+    box-shadow:inset 0 0 12px #00ffe10d;
+  }
+  .icon{
+    font-size:20px;color:var(--neon);
+    filter:drop-shadow(0 0 6px #00ffe155);
+  }
+  input[type=range]{
+    width:100%;
+    accent-color:var(--neon);
+  }
+  .footer{
+    margin-top:14px;display:flex;gap:10px;
+  }
+  .btn{
+    flex:1;border:none;border-radius:12px;
+    padding:12px;color:#001;
+    background:linear-gradient(90deg,var(--neon),#7afff0);
+    font-weight:700;cursor:pointer;
+  }
+  .btn.alt{
+    background:#00ffe120;color:var(--neon);
+  }
+</style>
+</head>
+<body>
+  <div class="panel">
+    <div class="title">
+      <h1>beast_store</h1>
+      <div class="chip">PRODUCTION</div>
+    </div>
+
+    <div class="grid">
+      <!-- Funções sem nome visível (apenas ícones) -->
+      <div class="card">
+        <div class="icon">🎯</div>
+        <input type="range" min="0" max="100" value="50">
+      </div>
+      <div class="card">
+        <div class="icon">🧠</div>
+        <input type="range" min="0" max="100" value="30">
+      </div>
+      <div class="card">
+        <div class="icon">👁️</div>
+        <input type="range" min="0" max="100" value="70">
+      </div>
+      <div class="card">
+        <div class="icon">🌀</div>
+        <input type="range" min="0" max="100" value="40">
+      </div>
+      <div class="card">
+        <div class="icon">⚙️</div>
+        <input type="range" min="0" max="100" value="20">
+      </div>
+      <div class="card">
+        <div class="icon">🔮</div>
+        <input type="range" min="0" max="100" value="60">
+      </div>
+    </div>
+
+    <div class="footer">
+      <button class="btn">ON</button>
+      <button class="btn alt">OFF</button>
+    </div>
+  </div>
+</body>
+</html>
